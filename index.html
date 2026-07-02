@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Registration Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC Training Institute</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Registration</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Registration Form -->
+        <section class="card">
+
+            <h2>Student Registration Form</h2>
+
+            <form id="registrationForm">
+
+                <!-- Name -->
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Enter Full Name">
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="Enter Email">
+                </div>
+
+                <!-- Mobile -->
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="text" id="mobile" placeholder="Enter Mobile Number">
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group">
+                    <label>Gender</label><br>
+
+                    <input type="radio" name="gender" value="Male"> Male
+
+                    <input type="radio" name="gender" value="Female"> Female
+
+                    <input type="radio" name="gender" value="Other"> Other
+                </div>
+
+                <!-- Department -->
+                <div class="form-group">
+                    <label>Department</label>
+
+                    <select id="department">
+                        <option value="">Select Department</option>
+                        <option>CSE</option>
+                        <option>IT</option>
+                        <option>ECE</option>
+                        <option>EEE</option>
+                        <option>Mechanical</option>
+                    </select>
+                </div>
+
+                <!-- Course -->
+                <div class="form-group">
+                    <label>Course</label>
+
+                    <select id="course">
+                        <option value="">Select Course</option>
+                        <option>Web Development</option>
+                        <option>Python</option>
+                        <option>Java</option>
+                        <option>Artificial Intelligence</option>
+                        <option>Data Science</option>
+                    </select>
+                </div>
+
+                <!-- Skills -->
+                <div class="form-group">
+
+                    <label>Skills</label><br>
+
+                    <input type="checkbox" value="HTML"> HTML
+
+                    <input type="checkbox" value="CSS"> CSS
+
+                    <input type="checkbox" value="JavaScript"> JavaScript
+
+                    <input type="checkbox" value="Python"> Python
+
+                </div>
+
+                <!-- DOB -->
+                <div class="form-group">
+                    <label>Date of Birth</label>
+
+                    <input type="date" id="dob">
+                </div>
+
+                <!-- Address -->
+                <div class="form-group">
+
+                    <label>Address</label>
+
+                    <textarea id="address" rows="4"></textarea>
+
+                </div>
+
+                <!-- Buttons -->
+                <div class="button-group">
+
+                    <button type="submit">
+                        Submit
+                    </button>
+
+                    <button type="reset">
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Registered Students -->
+        <section class="card">
+
+            <h2>Registered Students</h2>
+
+            <table id="studentTable">
+
+                <thead>
+
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Mobile</th>
+                        <th>Gender</th>
+                        <th>Department</th>
+                        <th>Course</th>
+                        <th>Skills</th>
+                        <th>DOB</th>
+                        <th>Address</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 ABC Training Institute | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
